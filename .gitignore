@@ -1,0 +1,6 @@
+output*/
+*.pt
+__pycache__/
+.venv/
+GUIDE_HE.md
+.pytest_cache/
